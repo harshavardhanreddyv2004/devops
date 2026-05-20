@@ -1,0 +1,13 @@
+2024-05-01 10:00:01 INFO  Starting CI pipeline for branch: main
+2024-05-01 10:00:02 INFO  Checking out repository...
+2024-05-01 10:00:03 INFO  Setting up Python 3.11 environment
+2024-05-01 10:00:05 INFO  Installing dependencies from requirements.txt
+2024-05-01 10:00:10 INFO  Running tests...
+2024-05-01 10:00:12 ERROR ModuleNotFoundError: No module named 'requests'
+2024-05-01 10:00:14 ERROR FAILED tests/test_parser.py::test_extract_errors - AssertionError: expected 3 errors, got 0
+2024-05-01 10:00:14 ERROR FAILED tests/test_parser.py::test_log_structure - KeyError: 'timestamp'
+2024-05-01 10:00:15 ERROR FAILED tests/test_api.py::test_groq_connection - ConnectionError: Max retries exceeded
+2024-05-01 10:00:15 ERROR 3 failed, 1 passed in 5.21s
+2024-05-01 10:00:16 INFO  Building Docker image...
+2024-05-01 10:00:20 ERROR ERROR: failed to solve: open Dockerfile: no such file or directory
+2024-05-01 10:00:20 FATAL Pipeline failed. Exiting with code 1.
